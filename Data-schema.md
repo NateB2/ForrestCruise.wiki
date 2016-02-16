@@ -30,7 +30,8 @@ The idea here is to split up the tracked paths into equidistant segments, say 25
 
 # Roads
 
-This will store info about the roads.  Hopefully the vast majority of the info can be scraped from various websites.
+This will store info about the roads.  Hopefully the vast majority of the info can be scraped from various websites. The reason for not using those sites directly is because we'll need to combine multiple sources - GIS data, road APIs, etc., so caching locally might yield better performance.
+
 * RoadId - the unique ID identifying each road
 * RoadName - the name of the road
 * RoadType - the type of the road - freeway, bike trail, unpaved trail, minor road, etc.
