@@ -7,8 +7,7 @@
 5.  The segments are sent back to the client, rendering on top of the map. 
 6.  Somehow, the user will be able to select groups of segments and offer feedback - whether a segment is inaccessible, rating the segment, etc.
   1. This could be as simple as tapping the route at the point where the run got interesting (e.g. transition from road to trails)
-  2. Inaccessible segments could be detected automatically. When the user deviates from the given route, we recalculate, and ask for clarification later (Did you decide to take a shortcut? Was the trail closed?)
-  3. Other ratings to consider. How tired are you? Was the trail in good condition (e.g. dry and not muddy)?
+  2. Other ratings to consider. How tired are you? Was the trail in good condition (e.g. dry and not muddy)?
 7.  The ratings will be saved using the UserInput schema
 
 
