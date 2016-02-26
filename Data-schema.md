@@ -38,7 +38,7 @@ This will store info about the roads.  Hopefully the vast majority of the info c
 * RoadId - the unique ID identifying each road
 * RoadName - the name of the road
 * RoadType - the type of the road - freeway, bike trail, unpaved trail, minor road, etc.
-* Have a look at the [http://rlisdiscovery.oregonmetro.gov/metadataviewer/display.cfm?meta_layer_id=2404#Section5](Metro trail schema), as there are a few other data points we might want to capture/scrape.
+* Have a look at the [Metro trail schema](http://rlisdiscovery.oregonmetro.gov/metadataviewer/display.cfm?meta_layer_id=2404#Section5), as there are a few other data points we might want to capture/scrape.
 
 # UserInputs
 
