@@ -14,7 +14,7 @@
 
 # Running Flow
 
-1. User will request a run for a certain distance.
+1. User will request a run for a certain distance (or time, or difficulty).
 2. Use statistics for each user to pick a few points with a radius TBD that are likely to be rated highly.
 3. Use the directions API to map out a route between the segments
 4. Chunk the route into segments and run them through an algorithm to see what percentage are likely to be rated highly. 
