@@ -4,6 +4,7 @@ This will store the data collected by the running app.
 
 * GpsCoordX - contains the GPS X coordinate
 * GpsCoordY - contains the GPS Y coordinate
+* Confidence (90% confidence that the actual location is within X meters of the given coordinate)
 * Altitude - contains the altitude
 * Speed - contains the measured speed
 * RoadId - contains the ID of the current road. The app will upload the name of the road, and it will be replaced with an ID by the data service
