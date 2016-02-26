@@ -5,6 +5,6 @@
   * We could also use caching to reduce the strain on the server. I’m betting that most people won’t have more than 20-30 routes that they actually like, so if we cache them on the device we won’t have to regenerate them every time.
 * Turn-by-turn directions - the core of this problem is detecting intersections and signaling which way to go. Most are 3 or 4 way intersections. In the beginning, we won’t always know when the user hits an intersection, because we haven’t captured all possible routes through the intersection. We have three options.
   * Mark the intersection explicitly in the data schema (best short-term solution, requires an extra interaction on the device)
-  * Implement an accurate turn-detection algorithm
+  * Implement an accurate turn-detection algorithm (difficult to avoid false-positives/negatives)
   * Run all possible permutations through each intersection (best long-term solution, requires more data)
 * Storage - My gut instinct is that we will be collecting a *ton* of data, and between that and computation time, we could be looking at some not-so-insignificant bills.  We need to do some measurements to see what the cost of it will be to store that kind of data, and how much we'll need to charge in order to break even.
