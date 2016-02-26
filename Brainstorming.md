@@ -20,7 +20,7 @@
 4. Chunk the route into segments and run them through an algorithm to see what percentage are likely to be rated highly. 
 5. If the predicted rating will be lower than expected, pick a few points close to the route and run it through the ML model again. 
 6. Evolve the route until either an iteration limit is reached, or the predicted rating value is high enough
-  1. If we are unable to generate a route, let the user know that more app training is needed.
+  1. If we are unable to generate a route, let the user know that more app training is needed (with an estimated of runs/miles left to train?).
 7. Send the finalized route to the client
 8. If the user deviates off-course, client will send start and end coordinates to service and the service will quickly attempt to come up with another model, using fewer iterations for better performance.
 9. At the end of the run, analyze the route and see if/where user deviated.  Ask to mark segment as blocked where user deviated, in case the user deviated due to an inaccessible trail.
