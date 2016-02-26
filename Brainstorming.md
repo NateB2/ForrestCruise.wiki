@@ -6,6 +6,7 @@
 4. The data service assigns a thread per request and processes the array, associating the RoadId, adding in a new one if necessary (especially for unmarked trails), and generating any segments and associating the SegmentId.  The altitude can be verified by comparing it to a mapping service, as GPS devices are notoriously inaccurate
 5.  The segments are sent back to the client, rendering on top of the map. 
 6.  Somehow, the user will be able to select groups of segments and offer feedback - whether a segment is inaccessible, rating the segment, etc.
+  1. This could be as simple as tapping the route at the point where the run got interesting (e.g. transition from road to trails)
 7.  The ratings will be saved using the UserInput schema
 
 
