@@ -8,6 +8,8 @@ This will store the data collected by the running app.
 * Altitude - contains the altitude
 * Speed - contains the measured speed
 * RoadId - contains the ID of the current road. The app will upload the name of the road, and it will be replaced with an ID by the data service
+  * Maybe we can get the name of the road from OpenStreetMap
+  * The SegmentId is probably enough to generate routes, but the RoadId will allow us to provide a bit more information during runs.
 * UserId - ID of the user
 * SegmentId - blank when uploaded - data service will assign a segment ID
 
