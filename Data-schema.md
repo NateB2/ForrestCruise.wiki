@@ -6,7 +6,7 @@ This will store the data collected by the running app.
 * GpsCoordY - contains the GPS Y coordinate
 * Confidence (90% confidence that the actual location is within X meters of the given coordinate)
 * Altitude - contains the altitude
-* Speed - contains the measured speed
+* Speed - contains the measured speed (or perhaps a timestamp? Might be a better approach, since we may want to smooth speed across multiple points, and don’t want to incur a loss of precision)
 * RoadId - contains the ID of the current road. The app will upload the name of the road, and it will be replaced with an ID by the data service
   * Maybe we can get the name of the road from OpenStreetMap
   * The SegmentId is probably enough to generate routes, but the RoadId will allow us to provide a bit more information during runs.
